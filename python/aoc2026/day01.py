@@ -5,6 +5,11 @@ Steve Copley
 -------------------------------------------------------------"""
 from utils import get_lines
 
+DAY = 1
+
+PART1_EXPECTED = 186276
+PART2_EXPECTED = 193050
+
 def parse(data, desc = True):
     # tally the frequency of values in a dict
     counts = {}
@@ -41,13 +46,13 @@ def part2(data):
 
 if __name__ == "__main__":
     # 1. Test against sample input first
-    sample_data = get_lines(1, sample=True)
-    expected_part1 = 186276
-    expected_part2 = 193050
-    assert part1(sample_data) == expected_part1
-    assert part2(sample_data) == expected_part2
+    sample_data = get_lines(DAY, sample=True)
+    assert part1(sample_data) == PART1_EXPECTED
+    assert part2(sample_data) == PART2_EXPECTED
+    print("Test samples passed!")
+    input("Press a key...")
 
     # 2. Run on actual puzzle input
-    data = get_lines(1)
+    data = get_lines(DAY)
     print("Part 1:", part1(data))
     print("Part 2:", part2(data))
