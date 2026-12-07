@@ -3,3 +3,6 @@
 .kotlin/
 build
 local.properties
+.venv/
+__pycache__/
+*.pyc
