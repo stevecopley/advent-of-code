@@ -8,8 +8,8 @@ Let's try a bit harder...
 
 <table>
     <tr>
-        <td><a href="src/aoc2026/Day01.py">01</a></td>
-        <td>02</td>
+        <td><a href="python/aoc2026/day01.py">01</a></td>
+        <td><a href="python/aoc2026/day02.py">02</a></td>
         <td>03</td>
         <td>04</td>
         <td>05</td>
